@@ -1,4 +1,4 @@
-1.Created a wiki repository
+![](https://github.com/manaswinivedula/web_mobile/blob/master/Documentation/Screenshot%20(4).png)1.Created a wiki repository
 ![](Documentation/Screenshot (4).png) 
 cloning to the local machine
 ![](Documentation/Screenshot (5).png)
