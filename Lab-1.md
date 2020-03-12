@@ -107,16 +107,23 @@ Also, the schema of view with the div elements.
 3. 
   ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr3.png)
 4. We added obstacles based on random number generation.
-  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr4.png)
+  
+
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr4.png)
+
 5. When the player touches the walls or touches itself or collides with obstacles then the following code will work.
-  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr6.png)
+  
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr6.png)
+
 6. When the user is making the best score then the previous best score gets updated. And, this code is written in a service file so that other components also can use the same best score.
 
-  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr8.png)
+  
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr8.png)
 
 D] Workflow:
 1. User Interface of Game:
- ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr9.png) 
+ 
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr9.png) 
 
 
 
@@ -126,17 +133,21 @@ D] Workflow:
 
 
 2. After Cling on start game, the player can see three modes:
- ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr10.png)
+ 
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr10.png)
  
 3. Classic Mode: When a player touches the walls then the game will be over.
   ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr11.png)
  
-![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr12.png)
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr12.png)
  
 4. No walls: No restriction of walls but if it touches itself then the game will be over.
-  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr13.png)
+ 
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr13.png)
+
 5.Obstacles mode: Snake should not touch walls and obstacles and itself, the game will be over.
-  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr14.png)
+ 
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr14.png)
 
 E] Dataset and Parameters:
 We are using keycodes of arrow keys for snake movements (up/down/left/right).
@@ -169,7 +180,7 @@ D] Workflow:
  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture4.PNG)
 2. The result for the search word “angular”
  
- ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture5.PNG)
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Cap5.PNG)
 E] Conclusion: By doing this task we got familiarity with the angular modules and the routing components.
 
 
