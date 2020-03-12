@@ -179,8 +179,8 @@ D] Workflow:
 1. The UI of the application at the start looks like below with the text holder having name, place or thing for the user’s preference.
  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture4.PNG)
 2. The result for the search word “angular”
- 
- ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Cap5.PNG)
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/cap5.png)
+
 E] Conclusion: By doing this task we got familiarity with the angular modules and the routing components.
 
 
