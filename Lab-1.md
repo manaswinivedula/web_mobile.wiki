@@ -33,36 +33,45 @@ Signup Function registers new users. It shows a warning message if the user trie
 ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/3.png)
  
 The Home page displays the username on the top right corner with a logout option right beside it. On the other side My Profile, My Courses and Explore sections are displayed.
-![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/4.png) 
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/14.png)
+ 
  
  
 WorkFlow
-![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/5.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/4.png)
+
  
 Invalid credentials
-![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/6.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/5.png)
+
  
 For wrong credentials
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/7.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/6.png)
+
 Signing up for new users
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/8.png)
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/7.png)
+
 Home page after logging in
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/9.png)
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/8.png)
+
 
 My profile with Personal and Contact information
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/10.png)
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/9.png)
+ 
 My Courses
- 
-![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/11.png)
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/10.png)
+
 On clicking enrollments till date, the website displays all the user courses
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/12.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/11.png)
+
 Explore displays two fields
- 
-![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/13.png)
+  ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/12.png)
+
 Advanced level in Software Development field
- ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/14.png)
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/13.png)
+
 Basic level in Hardware field
- 
+  ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/14.png)
 Making Website responsive 
  ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/15.png)
 Parameters
@@ -91,22 +100,23 @@ The main objective of this game is to get knowledge of Angular and Typescript by
 C] Approaches/ Methods:
 1. In component.html file, we have created containers and board views of the game.
 Also, the schema of view with the div elements.
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr1.png)
  
-2.  Based on the player's key event its next direction will get decided and the next direction shouldn’t be in the opposite direction of the current way of snake.
- 
+2.  Based on the player's key event its next direction will get decided and the next direction shouldn’t be in the opposite direction of the current way of a snake.
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr2.png.png)
 3. 
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr3.png)
 4. We added obstacles based on random number generation.
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr4.png)
 5. When the player touches the walls or touches itself or collides with obstacles then the following code will work.
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr6.png)
 6. When the user is making the best score then the previous best score gets updated. And, this code is written in a service file so that other components also can use the same best score.
 
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr8.png)
 
 D] Workflow:
 1. User Interface of Game:
- 
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr9.png) 
 
 
 
@@ -116,14 +126,17 @@ D] Workflow:
 
 
 2. After Cling on start game, the player can see three modes:
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr10.png)
  
 3. Classic Mode: When a player touches the walls then the game will be over.
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr11.png)
  
+![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr12.png)
  
 4. No walls: No restriction of walls but if it touches itself then the game will be over.
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr13.png)
 5.Obstacles mode: Snake should not touch walls and obstacles and itself, the game will be over.
- 
+  ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr14.png)
 
 E] Dataset and Parameters:
 We are using keycodes of arrow keys for snake movements (up/down/left/right).
@@ -143,16 +156,20 @@ The primary objective of this task is to search the basic terms like name, Place
 C] Approaches:
 1. First, we are taking the input from the input search box and then binding that to the display recipe module.
  
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture1.PNG)
 2. The second is we gave the Google API link and the key and have saved that JSON objects in a variable named Data.
  
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture2.PNG)
 3The third step is we have only displayed one Top result related to the search.
  
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture3.PNG)
 
 D] Workflow:
 1. The UI of the application at the start looks like below with the text holder having name, place or thing for the user’s preference.
- 
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture4.PNG)
 2. The result for the search word “angular”
  
+ ![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/Capture5.PNG)
 E] Conclusion: By doing this task we got familiarity with the angular modules and the routing components.
 
 
