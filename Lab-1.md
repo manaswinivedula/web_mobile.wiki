@@ -10,55 +10,61 @@ Massive open online course (MOOC) web application
 Introduction
 Creating a Multi-page responsive website using HTML, CSS, and JS. MOOC is a Massive open online course web application. This Website offers courses from Software and Hardware fields. Students can register and enroll in the courses or can just explore the courses by logging in as a Guest User.
 Features
-1.	The Website allows Users to register through the SignUp page and once the users register, they will be redirected
- to the Login page. They can log in with their credentials to explore and enroll in the courses.
-![](https://github.com/manaswinivedula/web_mobile/blob/master/webLabfinal/WebScreenshots/capr1.png) 
+1.	The Website allows Users to register through the SignUp page and once the users register, they will be redirected to the Login page. They can log in with their credentials to explore and enroll in the courses.
 2.	One can also just explore the Website without registering by logging in as a Guest User.
-3.	It has My Profile section where it displays User’s Personal and Contact information.
-4.	My Courses section displays User’s recently enrolled courses and all his courses.
-5.	The explore section has two fields, namely Software Development and Hardware. Each of these fields contains courses on two different levels ( Advanced and Basic).
-6.	This Website is a responsive Web page application.
 
-Approaches	
+3.	It has My Profile section where it displays User’s Personal and Contact information.
+
+4.	My Courses section displays User’s recently enrolled courses and all his courses.
+
+5.	The explore section has two fields, namely Software Development and Hardware. Each of these fields contains courses on two different levels ( Advanced and Basic).
+
+6.	This Website is a responsive Web page application.
+Approaches
+	
 The meta viewport tag makes the pages responsive for all the window sizes. The below part of code is added in every html page to make all of them responsive.
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/1.png) 
  
 Login Page contains Login, Signup, and Guest User buttons. If the user wants to log in as a Guest User, he can just click the Guest User Button to explore the Website. If the user is already registered and enters the correct credentials, he/she will be directed to the Home page. In case the user enters the wrong credentials, a warning message appears. The logic is written in the JavaScript function within the script tags.
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/2.png)
  
  
 Signup Function registers new users. It shows a warning message if the user tries to login with the same name which has already been registered earlier.
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/3.png)
  
 The Home page displays the username on the top right corner with a logout option right beside it. On the other side My Profile, My Courses and Explore sections are displayed.
- 
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/4.png) 
  
  
 WorkFlow
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/5.png)
  
 Invalid credentials
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/6.png)
  
 For wrong credentials
- 
-
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/7.png)
 Signing up for new users
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/8.png)
 Home page after logging in
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/9.png)
 
 My profile with Personal and Contact information
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/10.png)
 My Courses
  
-
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/11.png)
 On clicking enrollments till date, the website displays all the user courses
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/12.png)
 Explore displays two fields
  
-
+![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/13.png)
 Advanced level in Software Development field
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/14.png)
 Basic level in Hardware field
  
 Making Website responsive 
- 
+ ![](https://github.com/Yamini-Saraswathi/Demo/blob/master/labb1/15.png)
 Parameters
 Providing few User Credentials
 Username      Password
