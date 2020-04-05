@@ -25,11 +25,14 @@ Workflow:
  
 ![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c5.PNG)
 2. After entering all the details
+
  ![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c6.PNG)
 
 
 
+
 3.Order details through the Gmail
+
 ![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c7.PNG)
  
 
@@ -38,7 +41,7 @@ Workflow:
 
 4. Sending the Order details through Gmail.
 
- ![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c8.PNG)
+![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c8.PNG)
 
 
 5. Received Email.
