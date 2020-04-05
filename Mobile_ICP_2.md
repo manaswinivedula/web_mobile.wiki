@@ -45,6 +45,7 @@ Workflow:
 
 
 5. Received Email.
+
 ![](https://github.com/manaswinivedula/web_mobile/blob/master/MICP2/MyOrder/app/src/main/mobile2/c10.PNG)
  
 6. Order summary details
